@@ -62,3 +62,10 @@ Al cerrar mediante la opción **10**, la partida se guarda automáticamente en `
 ## Nota
 
 Proyecto académico desarrollado para practicar los fundamentos de POO. Se trata de una aplicación de **consola**, no de un videojuego gráfico ni de una implementación oficial de FarmVille.
+
+
+## Captura de ejecución
+
+Partida de demostración en Java. La consola muestra la compra de una segunda parcela y las 80 monedas restantes. Se verificó también el guardado al salir.
+
+![Consola de FarmVille tras comprar una parcela](screenshots/partida-granja.png)
