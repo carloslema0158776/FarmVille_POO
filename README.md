@@ -69,3 +69,15 @@ Proyecto académico desarrollado para practicar los fundamentos de POO. Se trata
 Partida de demostración en Java. La consola muestra la compra de una segunda parcela y las 80 monedas restantes. Se verificó también el guardado al salir.
 
 ![Consola de FarmVille tras comprar una parcela](screenshots/partida-granja.png)
+
+
+### Vistas adicionales
+
+- [Sembrar cultivo](screenshots/sembrar-cultivo.png)
+- [Cosechar cultivo](screenshots/cosechar-cultivo.png)
+- [Comprar animal](screenshots/comprar-animal.png)
+- [Alimentar animal](screenshots/alimentar-animal.png)
+- [Recolectar producto](screenshots/recolectar-producto.png)
+- [Consultar saldo](screenshots/consultar-saldo.png)
+- [Avanzar el tiempo](screenshots/avanzar-tiempo.png)
+- [Guardar y salir](screenshots/guardar-partida.png)
